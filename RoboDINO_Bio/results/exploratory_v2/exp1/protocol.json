@@ -1,0 +1,20 @@
+{
+  "status": "exploratory",
+  "prior_test_exposure": true,
+  "experiment": "exp1_capacity_matched_and_clean_finetuning",
+  "parameter_counts": {
+    "eeg": 15819,
+    "ecg": 15817,
+    "joint": 15755
+  },
+  "tuning_budget_per_model": 6,
+  "tuning_scope": "per_fold_validation_participants_only",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2"
+  }
+}

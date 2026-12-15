@@ -1,0 +1,2058 @@
+{
+  "eeg_dino": [
+    {
+      "dino": 1.6588959991931915,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.1076182425022125,
+      "teacher_feature_std": 0.17866424098610878,
+      "teacher_marginal_entropy": 2.3673590421676636,
+      "teacher_information_gap": 1.259740799665451
+    },
+    {
+      "dino": 1.6209695637226105,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.1885474920272827,
+      "teacher_feature_std": 0.1796255186200142,
+      "teacher_marginal_entropy": 2.562869668006897,
+      "teacher_information_gap": 1.3743221759796143
+    },
+    {
+      "dino": 1.6101309955120087,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.2155896127223969,
+      "teacher_feature_std": 0.1799718588590622,
+      "teacher_marginal_entropy": 2.6884732246398926,
+      "teacher_information_gap": 1.4728836119174957
+    },
+    {
+      "dino": 1.6280969381332397,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.210031807422638,
+      "teacher_feature_std": 0.18089386448264122,
+      "teacher_marginal_entropy": 2.750457465648651,
+      "teacher_information_gap": 1.5404256582260132
+    },
+    {
+      "dino": 1.5481092631816864,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.1617434322834015,
+      "teacher_feature_std": 0.18091010674834251,
+      "teacher_marginal_entropy": 2.779896080493927,
+      "teacher_information_gap": 1.6181526482105255
+    },
+    {
+      "dino": 1.4976578950881958,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.128688395023346,
+      "teacher_feature_std": 0.18154367431998253,
+      "teacher_marginal_entropy": 2.8304332494735718,
+      "teacher_information_gap": 1.7017448544502258
+    },
+    {
+      "dino": 1.4210731089115143,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.0893130600452423,
+      "teacher_feature_std": 0.18227775394916534,
+      "teacher_marginal_entropy": 2.8599653840065002,
+      "teacher_information_gap": 1.770652323961258
+    },
+    {
+      "dino": 1.349687248468399,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.0329313278198242,
+      "teacher_feature_std": 0.18177631124854088,
+      "teacher_marginal_entropy": 2.8557114601135254,
+      "teacher_information_gap": 1.8227801322937012
+    },
+    {
+      "dino": 1.3166033327579498,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.000846341252327,
+      "teacher_feature_std": 0.18212711066007614,
+      "teacher_marginal_entropy": 2.8756290078163147,
+      "teacher_information_gap": 1.8747826516628265
+    },
+    {
+      "dino": 1.267903596162796,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.9488659799098969,
+      "teacher_feature_std": 0.1821281500160694,
+      "teacher_marginal_entropy": 2.862472951412201,
+      "teacher_information_gap": 1.913606971502304
+    },
+    {
+      "dino": 1.1916424632072449,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8947662562131882,
+      "teacher_feature_std": 0.18337876349687576,
+      "teacher_marginal_entropy": 2.8841225504875183,
+      "teacher_information_gap": 1.989356279373169
+    },
+    {
+      "dino": 1.1362943053245544,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8557969629764557,
+      "teacher_feature_std": 0.18340929597616196,
+      "teacher_marginal_entropy": 2.8951171040534973,
+      "teacher_information_gap": 2.039320170879364
+    },
+    {
+      "dino": 1.0952082872390747,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8221686333417892,
+      "teacher_feature_std": 0.18279948458075523,
+      "teacher_marginal_entropy": 2.8779863119125366,
+      "teacher_information_gap": 2.055817663669586
+    },
+    {
+      "dino": 1.0331922620534897,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7669441401958466,
+      "teacher_feature_std": 0.1836133562028408,
+      "teacher_marginal_entropy": 2.8997812271118164,
+      "teacher_information_gap": 2.1328370571136475
+    },
+    {
+      "dino": 0.9934550672769547,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7450121492147446,
+      "teacher_feature_std": 0.18304333090782166,
+      "teacher_marginal_entropy": 2.886953592300415,
+      "teacher_information_gap": 2.1419414281845093
+    },
+    {
+      "dino": 0.9377181082963943,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.70545494556427,
+      "teacher_feature_std": 0.18304505199193954,
+      "teacher_marginal_entropy": 2.899036943912506,
+      "teacher_information_gap": 2.193581998348236
+    },
+    {
+      "dino": 0.9021309018135071,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6829903274774551,
+      "teacher_feature_std": 0.18427123129367828,
+      "teacher_marginal_entropy": 2.907859146595001,
+      "teacher_information_gap": 2.2248688340187073
+    },
+    {
+      "dino": 0.8809072822332382,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6495344191789627,
+      "teacher_feature_std": 0.1838781163096428,
+      "teacher_marginal_entropy": 2.8991509675979614,
+      "teacher_information_gap": 2.24961656332016
+    },
+    {
+      "dino": 0.8400537520647049,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6338742673397064,
+      "teacher_feature_std": 0.18376514315605164,
+      "teacher_marginal_entropy": 2.8950788974761963,
+      "teacher_information_gap": 2.2612046599388123
+    },
+    {
+      "dino": 0.8248800188302994,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6181457787752151,
+      "teacher_feature_std": 0.1845802254974842,
+      "teacher_marginal_entropy": 2.9084919691085815,
+      "teacher_information_gap": 2.290346145629883
+    },
+    {
+      "dino": 0.7970442920923233,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.5711619704961777,
+      "teacher_feature_std": 0.18430184200406075,
+      "teacher_marginal_entropy": 2.9046066403388977,
+      "teacher_information_gap": 2.3334447145462036
+    },
+    {
+      "dino": 0.7741395086050034,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.53579081594944,
+      "teacher_feature_std": 0.18407795578241348,
+      "teacher_marginal_entropy": 2.8842111229896545,
+      "teacher_information_gap": 2.3484203219413757
+    },
+    {
+      "dino": 0.7131705731153488,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.5197542384266853,
+      "teacher_feature_std": 0.18439139798283577,
+      "teacher_marginal_entropy": 2.903848350048065,
+      "teacher_information_gap": 2.3840941190719604
+    },
+    {
+      "dino": 0.7269418686628342,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.49944643676280975,
+      "teacher_feature_std": 0.1842731013894081,
+      "teacher_marginal_entropy": 2.916047155857086,
+      "teacher_information_gap": 2.41660076379776
+    },
+    {
+      "dino": 0.6516858786344528,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.46504589915275574,
+      "teacher_feature_std": 0.1840001493692398,
+      "teacher_marginal_entropy": 2.8845845460891724,
+      "teacher_information_gap": 2.4195386171340942
+    },
+    {
+      "dino": 0.6523302644491196,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.4542577788233757,
+      "teacher_feature_std": 0.18411267548799515,
+      "teacher_marginal_entropy": 2.8665358424186707,
+      "teacher_information_gap": 2.4122780561447144
+    },
+    {
+      "dino": 0.6216872781515121,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.43131985515356064,
+      "teacher_feature_std": 0.18463026732206345,
+      "teacher_marginal_entropy": 2.903104543685913,
+      "teacher_information_gap": 2.4717847108840942
+    },
+    {
+      "dino": 0.5848700255155563,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.41578269749879837,
+      "teacher_feature_std": 0.1846686266362667,
+      "teacher_marginal_entropy": 2.8767653107643127,
+      "teacher_information_gap": 2.460982620716095
+    },
+    {
+      "dino": 0.5697174817323685,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.39149540662765503,
+      "teacher_feature_std": 0.18441753089427948,
+      "teacher_marginal_entropy": 2.8647067546844482,
+      "teacher_information_gap": 2.473211407661438
+    },
+    {
+      "dino": 0.5791991502046585,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.38149889558553696,
+      "teacher_feature_std": 0.18464906886219978,
+      "teacher_marginal_entropy": 2.8978147506713867,
+      "teacher_information_gap": 2.5163158178329468
+    },
+    {
+      "dino": 0.56108058989048,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3695922717452049,
+      "teacher_feature_std": 0.1839209981262684,
+      "teacher_marginal_entropy": 2.849570333957672,
+      "teacher_information_gap": 2.479978084564209
+    },
+    {
+      "dino": 0.5179119482636452,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.35278233140707016,
+      "teacher_feature_std": 0.1848866157233715,
+      "teacher_marginal_entropy": 2.8999897837638855,
+      "teacher_information_gap": 2.5472074151039124
+    },
+    {
+      "dino": 0.5035920739173889,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3339715749025345,
+      "teacher_feature_std": 0.184233870357275,
+      "teacher_marginal_entropy": 2.853314518928528,
+      "teacher_information_gap": 2.5193429589271545
+    },
+    {
+      "dino": 0.5143030807375908,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3323149085044861,
+      "teacher_feature_std": 0.1832316592335701,
+      "teacher_marginal_entropy": 2.87492299079895,
+      "teacher_information_gap": 2.542608082294464
+    },
+    {
+      "dino": 0.4711536318063736,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.32076506316661835,
+      "teacher_feature_std": 0.18447145074605942,
+      "teacher_marginal_entropy": 2.8665611147880554,
+      "teacher_information_gap": 2.5457960963249207
+    },
+    {
+      "dino": 0.4917750060558319,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.31538550555706024,
+      "teacher_feature_std": 0.18439018353819847,
+      "teacher_marginal_entropy": 2.8595388531684875,
+      "teacher_information_gap": 2.544153332710266
+    },
+    {
+      "dino": 0.4478534683585167,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2899014428257942,
+      "teacher_feature_std": 0.18473845347762108,
+      "teacher_marginal_entropy": 2.869657576084137,
+      "teacher_information_gap": 2.5797561407089233
+    },
+    {
+      "dino": 0.43348378688097,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2880495637655258,
+      "teacher_feature_std": 0.18439186364412308,
+      "teacher_marginal_entropy": 2.8783422112464905,
+      "teacher_information_gap": 2.5902926921844482
+    },
+    {
+      "dino": 0.4270992577075958,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.27868326008319855,
+      "teacher_feature_std": 0.184273112565279,
+      "teacher_marginal_entropy": 2.8947444558143616,
+      "teacher_information_gap": 2.616061210632324
+    },
+    {
+      "dino": 0.4274532049894333,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.27099332585930824,
+      "teacher_feature_std": 0.18422503024339676,
+      "teacher_marginal_entropy": 2.8488869071006775,
+      "teacher_information_gap": 2.577893555164337
+    },
+    {
+      "dino": 0.4019772708415985,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.26531387120485306,
+      "teacher_feature_std": 0.18499501049518585,
+      "teacher_marginal_entropy": 2.8890377283096313,
+      "teacher_information_gap": 2.623723864555359
+    },
+    {
+      "dino": 0.39389943331480026,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.25991298630833626,
+      "teacher_feature_std": 0.18485700711607933,
+      "teacher_marginal_entropy": 2.8704583644866943,
+      "teacher_information_gap": 2.6105453968048096
+    },
+    {
+      "dino": 0.3895128220319748,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.25624527409672737,
+      "teacher_feature_std": 0.18552426621317863,
+      "teacher_marginal_entropy": 2.871019721031189,
+      "teacher_information_gap": 2.614774465560913
+    },
+    {
+      "dino": 0.38436590135097504,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.25176937878131866,
+      "teacher_feature_std": 0.18541284278035164,
+      "teacher_marginal_entropy": 2.865898549556732,
+      "teacher_information_gap": 2.6141291856765747
+    },
+    {
+      "dino": 0.37327761203050613,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.23656808584928513,
+      "teacher_feature_std": 0.18407458811998367,
+      "teacher_marginal_entropy": 2.853960692882538,
+      "teacher_information_gap": 2.617392599582672
+    },
+    {
+      "dino": 0.3898026570677757,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.23709625378251076,
+      "teacher_feature_std": 0.18478668853640556,
+      "teacher_marginal_entropy": 2.8376563787460327,
+      "teacher_information_gap": 2.6005601286888123
+    },
+    {
+      "dino": 0.3586127534508705,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2366744428873062,
+      "teacher_feature_std": 0.18492049723863602,
+      "teacher_marginal_entropy": 2.877568781375885,
+      "teacher_information_gap": 2.640894293785095
+    },
+    {
+      "dino": 0.37262388318777084,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.23616139590740204,
+      "teacher_feature_std": 0.18457293137907982,
+      "teacher_marginal_entropy": 2.8587934374809265,
+      "teacher_information_gap": 2.622632086277008
+    },
+    {
+      "dino": 0.35653291642665863,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.22790378332138062,
+      "teacher_feature_std": 0.18507208302617073,
+      "teacher_marginal_entropy": 2.8471603989601135,
+      "teacher_information_gap": 2.619256615638733
+    },
+    {
+      "dino": 0.3457203283905983,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.22536350041627884,
+      "teacher_feature_std": 0.1848369799554348,
+      "teacher_marginal_entropy": 2.870140492916107,
+      "teacher_information_gap": 2.644776940345764
+    },
+    {
+      "dino": 0.34285756945610046,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21456855162978172,
+      "teacher_feature_std": 0.1848352812230587,
+      "teacher_marginal_entropy": 2.871718943119049,
+      "teacher_information_gap": 2.657150387763977
+    },
+    {
+      "dino": 0.3530174568295479,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21446512266993523,
+      "teacher_feature_std": 0.18567384406924248,
+      "teacher_marginal_entropy": 2.8663002848625183,
+      "teacher_information_gap": 2.6518351435661316
+    },
+    {
+      "dino": 0.3321525454521179,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21530893817543983,
+      "teacher_feature_std": 0.18492649495601654,
+      "teacher_marginal_entropy": 2.8330103158950806,
+      "teacher_information_gap": 2.617701292037964
+    },
+    {
+      "dino": 0.3450738713145256,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21185433492064476,
+      "teacher_feature_std": 0.18515059351921082,
+      "teacher_marginal_entropy": 2.8858649134635925,
+      "teacher_information_gap": 2.6740105748176575
+    },
+    {
+      "dino": 0.3281549960374832,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21237343922257423,
+      "teacher_feature_std": 0.18545211851596832,
+      "teacher_marginal_entropy": 2.8780680894851685,
+      "teacher_information_gap": 2.6656946539878845
+    },
+    {
+      "dino": 0.32348010689020157,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.20620551705360413,
+      "teacher_feature_std": 0.18540309369564056,
+      "teacher_marginal_entropy": 2.87632155418396,
+      "teacher_information_gap": 2.6701160073280334
+    },
+    {
+      "dino": 0.3371388390660286,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.20495204627513885,
+      "teacher_feature_std": 0.18452073633670807,
+      "teacher_marginal_entropy": 2.8606473803520203,
+      "teacher_information_gap": 2.65569531917572
+    },
+    {
+      "dino": 0.3338426686823368,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.20011598244309425,
+      "teacher_feature_std": 0.185027614235878,
+      "teacher_marginal_entropy": 2.819718599319458,
+      "teacher_information_gap": 2.619602620601654
+    },
+    {
+      "dino": 0.3069191128015518,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.20145880803465843,
+      "teacher_feature_std": 0.1850689984858036,
+      "teacher_marginal_entropy": 2.868947446346283,
+      "teacher_information_gap": 2.6674886345863342
+    },
+    {
+      "dino": 0.31207022070884705,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.20202377066016197,
+      "teacher_feature_std": 0.18393395841121674,
+      "teacher_marginal_entropy": 2.8284260034561157,
+      "teacher_information_gap": 2.626402199268341
+    },
+    {
+      "dino": 0.3146221563220024,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.19260986894369125,
+      "teacher_feature_std": 0.18447118625044823,
+      "teacher_marginal_entropy": 2.807832896709442,
+      "teacher_information_gap": 2.615222990512848
+    },
+    {
+      "dino": 0.3060222566127777,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.1950773522257805,
+      "teacher_feature_std": 0.18539637699723244,
+      "teacher_marginal_entropy": 2.8513821959495544,
+      "teacher_information_gap": 2.6563048362731934
+    },
+    {
+      "dino": 0.3119010552763939,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.19503232091665268,
+      "teacher_feature_std": 0.18498679623007774,
+      "teacher_marginal_entropy": 2.8539113998413086,
+      "teacher_information_gap": 2.6588791012763977
+    },
+    {
+      "dino": 0.3263024017214775,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.19302702695131302,
+      "teacher_feature_std": 0.1846032813191414,
+      "teacher_marginal_entropy": 2.8706425428390503,
+      "teacher_information_gap": 2.677615523338318
+    }
+  ],
+  "ecg_dino": [
+    {
+      "dino": 1.5892882645130157,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.160356879234314,
+      "teacher_feature_std": 0.16806137934327126,
+      "teacher_marginal_entropy": 2.1397289037704468,
+      "teacher_information_gap": 0.9793720245361328
+    },
+    {
+      "dino": 1.6816802024841309,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.3351502120494843,
+      "teacher_feature_std": 0.1688309647142887,
+      "teacher_marginal_entropy": 2.4463599920272827,
+      "teacher_information_gap": 1.1112097799777985
+    },
+    {
+      "dino": 1.8103378415107727,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.478397160768509,
+      "teacher_feature_std": 0.16792034730315208,
+      "teacher_marginal_entropy": 2.7127989530563354,
+      "teacher_information_gap": 1.2344017922878265
+    },
+    {
+      "dino": 1.9301321506500244,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.5656231045722961,
+      "teacher_feature_std": 0.16832255572080612,
+      "teacher_marginal_entropy": 2.923843204975128,
+      "teacher_information_gap": 1.358220100402832
+    },
+    {
+      "dino": 1.8578055202960968,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.478418231010437,
+      "teacher_feature_std": 0.16918042674660683,
+      "teacher_marginal_entropy": 2.9555071592330933,
+      "teacher_information_gap": 1.4770889282226562
+    },
+    {
+      "dino": 1.6420353055000305,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.3220864832401276,
+      "teacher_feature_std": 0.16924120858311653,
+      "teacher_marginal_entropy": 2.8516607880592346,
+      "teacher_information_gap": 1.529574304819107
+    },
+    {
+      "dino": 1.4681919813156128,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.135339230298996,
+      "teacher_feature_std": 0.17097095772624016,
+      "teacher_marginal_entropy": 2.7025700211524963,
+      "teacher_information_gap": 1.5672307908535004
+    },
+    {
+      "dino": 1.3625075221061707,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.9734833687543869,
+      "teacher_feature_std": 0.17194989696145058,
+      "teacher_marginal_entropy": 2.5981181859970093,
+      "teacher_information_gap": 1.6246348023414612
+    },
+    {
+      "dino": 1.259738713502884,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.9088158160448074,
+      "teacher_feature_std": 0.17235493659973145,
+      "teacher_marginal_entropy": 2.5282286405563354,
+      "teacher_information_gap": 1.6194128394126892
+    },
+    {
+      "dino": 1.1731756925582886,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.818600669503212,
+      "teacher_feature_std": 0.17313863709568977,
+      "teacher_marginal_entropy": 2.4769623279571533,
+      "teacher_information_gap": 1.6583616733551025
+    },
+    {
+      "dino": 1.142647698521614,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8007926642894745,
+      "teacher_feature_std": 0.172999307513237,
+      "teacher_marginal_entropy": 2.4838987588882446,
+      "teacher_information_gap": 1.6831060945987701
+    },
+    {
+      "dino": 1.173012763261795,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7860712110996246,
+      "teacher_feature_std": 0.17299451678991318,
+      "teacher_marginal_entropy": 2.498313009738922,
+      "teacher_information_gap": 1.7122418284416199
+    },
+    {
+      "dino": 1.1413211226463318,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7935524880886078,
+      "teacher_feature_std": 0.17345022410154343,
+      "teacher_marginal_entropy": 2.5456533432006836,
+      "teacher_information_gap": 1.7521008551120758
+    },
+    {
+      "dino": 1.0809823274612427,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7785661071538925,
+      "teacher_feature_std": 0.1732684224843979,
+      "teacher_marginal_entropy": 2.5369595289230347,
+      "teacher_information_gap": 1.7583934366703033
+    },
+    {
+      "dino": 1.1742985844612122,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8012757152318954,
+      "teacher_feature_std": 0.1742032989859581,
+      "teacher_marginal_entropy": 2.626062273979187,
+      "teacher_information_gap": 1.8247865736484528
+    },
+    {
+      "dino": 1.1478353142738342,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8148182481527328,
+      "teacher_feature_std": 0.17459950223565102,
+      "teacher_marginal_entropy": 2.673913538455963,
+      "teacher_information_gap": 1.8590953052043915
+    },
+    {
+      "dino": 1.1413371860980988,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.839671403169632,
+      "teacher_feature_std": 0.17433039098978043,
+      "teacher_marginal_entropy": 2.7344008088111877,
+      "teacher_information_gap": 1.8947293758392334
+    },
+    {
+      "dino": 1.2122838497161865,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8460371196269989,
+      "teacher_feature_std": 0.1744045466184616,
+      "teacher_marginal_entropy": 2.76007479429245,
+      "teacher_information_gap": 1.9140376448631287
+    },
+    {
+      "dino": 1.1672483831644058,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8535562306642532,
+      "teacher_feature_std": 0.17517762631177902,
+      "teacher_marginal_entropy": 2.8072081208229065,
+      "teacher_information_gap": 1.9536519050598145
+    },
+    {
+      "dino": 1.202344834804535,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.871065303683281,
+      "teacher_feature_std": 0.1751888394355774,
+      "teacher_marginal_entropy": 2.845422148704529,
+      "teacher_information_gap": 1.9743569493293762
+    },
+    {
+      "dino": 1.1879593431949615,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8669290542602539,
+      "teacher_feature_std": 0.17621959745883942,
+      "teacher_marginal_entropy": 2.8946577310562134,
+      "teacher_information_gap": 2.027728646993637
+    },
+    {
+      "dino": 1.1614120602607727,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8561810255050659,
+      "teacher_feature_std": 0.17584530264139175,
+      "teacher_marginal_entropy": 2.8910524249076843,
+      "teacher_information_gap": 2.034871369600296
+    },
+    {
+      "dino": 1.2118600010871887,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8617622554302216,
+      "teacher_feature_std": 0.1760581023991108,
+      "teacher_marginal_entropy": 2.9295865893363953,
+      "teacher_information_gap": 2.0678243041038513
+    },
+    {
+      "dino": 1.2290595471858978,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8427611142396927,
+      "teacher_feature_std": 0.176760483533144,
+      "teacher_marginal_entropy": 2.9378020763397217,
+      "teacher_information_gap": 2.09504097700119
+    },
+    {
+      "dino": 1.1496503949165344,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8241022080183029,
+      "teacher_feature_std": 0.17670532688498497,
+      "teacher_marginal_entropy": 2.93783438205719,
+      "teacher_information_gap": 2.113732159137726
+    },
+    {
+      "dino": 1.1448797583580017,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8239029049873352,
+      "teacher_feature_std": 0.17762869969010353,
+      "teacher_marginal_entropy": 2.9742313027381897,
+      "teacher_information_gap": 2.1503283977508545
+    },
+    {
+      "dino": 1.15617173910141,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.809000164270401,
+      "teacher_feature_std": 0.17683469876646996,
+      "teacher_marginal_entropy": 2.975866675376892,
+      "teacher_information_gap": 2.1668665409088135
+    },
+    {
+      "dino": 1.1655328869819641,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8166805952787399,
+      "teacher_feature_std": 0.1777023747563362,
+      "teacher_marginal_entropy": 2.9945465326309204,
+      "teacher_information_gap": 2.1778659224510193
+    },
+    {
+      "dino": 1.110782414674759,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8036915510892868,
+      "teacher_feature_std": 0.1783275343477726,
+      "teacher_marginal_entropy": 2.998067259788513,
+      "teacher_information_gap": 2.19437575340271
+    },
+    {
+      "dino": 1.1185060739517212,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7914402335882187,
+      "teacher_feature_std": 0.17821596562862396,
+      "teacher_marginal_entropy": 3.0284096598625183,
+      "teacher_information_gap": 2.2369694113731384
+    },
+    {
+      "dino": 1.1009461879730225,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7845926880836487,
+      "teacher_feature_std": 0.17763977870345116,
+      "teacher_marginal_entropy": 3.023191511631012,
+      "teacher_information_gap": 2.2385988235473633
+    },
+    {
+      "dino": 1.1257573366165161,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7726836800575256,
+      "teacher_feature_std": 0.17910797521471977,
+      "teacher_marginal_entropy": 3.051256835460663,
+      "teacher_information_gap": 2.278573155403137
+    },
+    {
+      "dino": 1.0544007122516632,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7806931436061859,
+      "teacher_feature_std": 0.17785225063562393,
+      "teacher_marginal_entropy": 3.010758936405182,
+      "teacher_information_gap": 2.2300657629966736
+    },
+    {
+      "dino": 1.1005318760871887,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7508123815059662,
+      "teacher_feature_std": 0.17922243475914001,
+      "teacher_marginal_entropy": 3.027133285999298,
+      "teacher_information_gap": 2.2763208746910095
+    },
+    {
+      "dino": 1.0592201352119446,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7298343926668167,
+      "teacher_feature_std": 0.17871558293700218,
+      "teacher_marginal_entropy": 3.0275431275367737,
+      "teacher_information_gap": 2.297708749771118
+    },
+    {
+      "dino": 1.0362292975187302,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.715127244591713,
+      "teacher_feature_std": 0.17947593703866005,
+      "teacher_marginal_entropy": 3.0274553298950195,
+      "teacher_information_gap": 2.3123281002044678
+    },
+    {
+      "dino": 1.0288903415203094,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7153004705905914,
+      "teacher_feature_std": 0.17976310476660728,
+      "teacher_marginal_entropy": 3.0506396889686584,
+      "teacher_information_gap": 2.3353391885757446
+    },
+    {
+      "dino": 1.0400418192148209,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7134812623262405,
+      "teacher_feature_std": 0.18061929568648338,
+      "teacher_marginal_entropy": 3.0564019680023193,
+      "teacher_information_gap": 2.34292072057724
+    },
+    {
+      "dino": 1.0316381007432938,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6980574578046799,
+      "teacher_feature_std": 0.1803000122308731,
+      "teacher_marginal_entropy": 3.0537004470825195,
+      "teacher_information_gap": 2.3556429743766785
+    },
+    {
+      "dino": 1.052428960800171,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7010394036769867,
+      "teacher_feature_std": 0.18082473799586296,
+      "teacher_marginal_entropy": 3.0610804557800293,
+      "teacher_information_gap": 2.360041081905365
+    },
+    {
+      "dino": 0.9953039288520813,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6914521008729935,
+      "teacher_feature_std": 0.1803492270410061,
+      "teacher_marginal_entropy": 3.0737462043762207,
+      "teacher_information_gap": 2.3822941184043884
+    },
+    {
+      "dino": 1.0118108540773392,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6877687722444534,
+      "teacher_feature_std": 0.17953185737133026,
+      "teacher_marginal_entropy": 3.0355339646339417,
+      "teacher_information_gap": 2.3477652072906494
+    },
+    {
+      "dino": 1.0048242509365082,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6903693526983261,
+      "teacher_feature_std": 0.180930245667696,
+      "teacher_marginal_entropy": 3.0769338607788086,
+      "teacher_information_gap": 2.386564552783966
+    },
+    {
+      "dino": 0.9764910489320755,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6697928458452225,
+      "teacher_feature_std": 0.18121331185102463,
+      "teacher_marginal_entropy": 3.0729143619537354,
+      "teacher_information_gap": 2.4031214714050293
+    },
+    {
+      "dino": 0.9637805223464966,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6556751728057861,
+      "teacher_feature_std": 0.18170306831598282,
+      "teacher_marginal_entropy": 3.0670818090438843,
+      "teacher_information_gap": 2.4114065766334534
+    },
+    {
+      "dino": 0.946683943271637,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.66096431016922,
+      "teacher_feature_std": 0.1809951700270176,
+      "teacher_marginal_entropy": 3.0744173526763916,
+      "teacher_information_gap": 2.413452982902527
+    },
+    {
+      "dino": 0.9506848305463791,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.650657445192337,
+      "teacher_feature_std": 0.181486077606678,
+      "teacher_marginal_entropy": 3.0629016160964966,
+      "teacher_information_gap": 2.412244141101837
+    },
+    {
+      "dino": 0.9461843371391296,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.643851026892662,
+      "teacher_feature_std": 0.18172571808099747,
+      "teacher_marginal_entropy": 3.032524287700653,
+      "teacher_information_gap": 2.38867324590683
+    },
+    {
+      "dino": 0.9474281072616577,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6417637169361115,
+      "teacher_feature_std": 0.18087221682071686,
+      "teacher_marginal_entropy": 3.0554776787757874,
+      "teacher_information_gap": 2.4137139320373535
+    },
+    {
+      "dino": 0.9616963565349579,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6383665055036545,
+      "teacher_feature_std": 0.18164881691336632,
+      "teacher_marginal_entropy": 3.0779980421066284,
+      "teacher_information_gap": 2.4396315217018127
+    },
+    {
+      "dino": 0.9158652871847153,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6210769414901733,
+      "teacher_feature_std": 0.1821560077369213,
+      "teacher_marginal_entropy": 3.061848819255829,
+      "teacher_information_gap": 2.4407718181610107
+    },
+    {
+      "dino": 0.9472741931676865,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6328039616346359,
+      "teacher_feature_std": 0.1812988854944706,
+      "teacher_marginal_entropy": 3.0388904809951782,
+      "teacher_information_gap": 2.406086504459381
+    },
+    {
+      "dino": 0.9027208983898163,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.629288375377655,
+      "teacher_feature_std": 0.18114258348941803,
+      "teacher_marginal_entropy": 3.0393598675727844,
+      "teacher_information_gap": 2.4100714921951294
+    },
+    {
+      "dino": 0.8903678208589554,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6311505287885666,
+      "teacher_feature_std": 0.18182503432035446,
+      "teacher_marginal_entropy": 3.0238059163093567,
+      "teacher_information_gap": 2.392655313014984
+    },
+    {
+      "dino": 0.9202331602573395,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.62345851957798,
+      "teacher_feature_std": 0.18172639980912209,
+      "teacher_marginal_entropy": 3.065839409828186,
+      "teacher_information_gap": 2.442380905151367
+    },
+    {
+      "dino": 0.9092915058135986,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6198731660842896,
+      "teacher_feature_std": 0.18126260861754417,
+      "teacher_marginal_entropy": 3.0361605286598206,
+      "teacher_information_gap": 2.4162873029708862
+    },
+    {
+      "dino": 0.8918150812387466,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6038015484809875,
+      "teacher_feature_std": 0.18122132122516632,
+      "teacher_marginal_entropy": 3.031165599822998,
+      "teacher_information_gap": 2.4273640513420105
+    },
+    {
+      "dino": 0.9451432377099991,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.612803652882576,
+      "teacher_feature_std": 0.18180760368704796,
+      "teacher_marginal_entropy": 3.0485658049583435,
+      "teacher_information_gap": 2.435762107372284
+    },
+    {
+      "dino": 0.8829338997602463,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6012895852327347,
+      "teacher_feature_std": 0.18258916214108467,
+      "teacher_marginal_entropy": 3.054765999317169,
+      "teacher_information_gap": 2.4534764289855957
+    },
+    {
+      "dino": 0.9271830767393112,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6110228002071381,
+      "teacher_feature_std": 0.18215259164571762,
+      "teacher_marginal_entropy": 3.0480962991714478,
+      "teacher_information_gap": 2.437073528766632
+    },
+    {
+      "dino": 0.9235242009162903,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6057888865470886,
+      "teacher_feature_std": 0.18191415071487427,
+      "teacher_marginal_entropy": 3.042444586753845,
+      "teacher_information_gap": 2.4366557002067566
+    },
+    {
+      "dino": 0.9017505347728729,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6070118993520737,
+      "teacher_feature_std": 0.18245862796902657,
+      "teacher_marginal_entropy": 3.0441293120384216,
+      "teacher_information_gap": 2.4371174573898315
+    },
+    {
+      "dino": 0.8999984115362167,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.5945697501301765,
+      "teacher_feature_std": 0.18195265904068947,
+      "teacher_marginal_entropy": 3.0547048449516296,
+      "teacher_information_gap": 2.4601351022720337
+    },
+    {
+      "dino": 0.8890214413404465,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.593771755695343,
+      "teacher_feature_std": 0.18204410001635551,
+      "teacher_marginal_entropy": 3.0650217533111572,
+      "teacher_information_gap": 2.471249997615814
+    }
+  ],
+  "joint_dino": [
+    {
+      "dino": 1.436512053012848,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.9478352665901184,
+      "teacher_feature_std": 0.17710883542895317,
+      "teacher_marginal_entropy": 2.234760344028473,
+      "teacher_information_gap": 1.2869250774383545
+    },
+    {
+      "dino": 1.4045041799545288,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.0482887029647827,
+      "teacher_feature_std": 0.17699620872735977,
+      "teacher_marginal_entropy": 2.4435653686523438,
+      "teacher_information_gap": 1.395276665687561
+    },
+    {
+      "dino": 1.4492812752723694,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.135659098625183,
+      "teacher_feature_std": 0.17833701521158218,
+      "teacher_marginal_entropy": 2.64200621843338,
+      "teacher_information_gap": 1.506347119808197
+    },
+    {
+      "dino": 1.4879944622516632,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.1694877743721008,
+      "teacher_feature_std": 0.17894934490323067,
+      "teacher_marginal_entropy": 2.787368416786194,
+      "teacher_information_gap": 1.617880642414093
+    },
+    {
+      "dino": 1.4898573458194733,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.1770276725292206,
+      "teacher_feature_std": 0.17994142696261406,
+      "teacher_marginal_entropy": 2.8766655921936035,
+      "teacher_information_gap": 1.699637919664383
+    },
+    {
+      "dino": 1.4507522583007812,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.1556177586317062,
+      "teacher_feature_std": 0.18062113225460052,
+      "teacher_marginal_entropy": 2.948980152606964,
+      "teacher_information_gap": 1.7933623790740967
+    },
+    {
+      "dino": 1.4065096974372864,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.1201088726520538,
+      "teacher_feature_std": 0.181983582675457,
+      "teacher_marginal_entropy": 2.9838984608650208,
+      "teacher_information_gap": 1.863789588212967
+    },
+    {
+      "dino": 1.3607403635978699,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.071647733449936,
+      "teacher_feature_std": 0.1831626258790493,
+      "teacher_marginal_entropy": 2.9719907641410828,
+      "teacher_information_gap": 1.9003430306911469
+    },
+    {
+      "dino": 1.3065167367458344,
+      "cross_modal": 0.0,
+      "teacher_entropy": 1.0011644661426544,
+      "teacher_feature_std": 0.1832348108291626,
+      "teacher_marginal_entropy": 2.9498934149742126,
+      "teacher_information_gap": 1.9487289786338806
+    },
+    {
+      "dino": 1.2440230548381805,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.9326768964529037,
+      "teacher_feature_std": 0.1839166134595871,
+      "teacher_marginal_entropy": 2.957552671432495,
+      "teacher_information_gap": 2.02487576007843
+    },
+    {
+      "dino": 1.1641984581947327,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8749035149812698,
+      "teacher_feature_std": 0.18420618399977684,
+      "teacher_marginal_entropy": 2.944585919380188,
+      "teacher_information_gap": 2.0696824193000793
+    },
+    {
+      "dino": 1.1169807314872742,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.8310230672359467,
+      "teacher_feature_std": 0.18449469655752182,
+      "teacher_marginal_entropy": 2.9270808696746826,
+      "teacher_information_gap": 2.0960578620433807
+    },
+    {
+      "dino": 1.0495255887508392,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7828277796506882,
+      "teacher_feature_std": 0.1846475973725319,
+      "teacher_marginal_entropy": 2.9231593012809753,
+      "teacher_information_gap": 2.140331506729126
+    },
+    {
+      "dino": 1.0208068788051605,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7512040138244629,
+      "teacher_feature_std": 0.1850661151111126,
+      "teacher_marginal_entropy": 2.932422697544098,
+      "teacher_information_gap": 2.181218683719635
+    },
+    {
+      "dino": 0.9742525517940521,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7204114198684692,
+      "teacher_feature_std": 0.18601061776280403,
+      "teacher_marginal_entropy": 2.958655834197998,
+      "teacher_information_gap": 2.238244414329529
+    },
+    {
+      "dino": 0.9389601051807404,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.7063265889883041,
+      "teacher_feature_std": 0.18577226623892784,
+      "teacher_marginal_entropy": 2.953812301158905,
+      "teacher_information_gap": 2.2474857568740845
+    },
+    {
+      "dino": 0.9029664993286133,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.682915061712265,
+      "teacher_feature_std": 0.18647508323192596,
+      "teacher_marginal_entropy": 2.9632657170295715,
+      "teacher_information_gap": 2.280350685119629
+    },
+    {
+      "dino": 0.8786706179380417,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.655779093503952,
+      "teacher_feature_std": 0.18640418723225594,
+      "teacher_marginal_entropy": 2.9657103419303894,
+      "teacher_information_gap": 2.309931218624115
+    },
+    {
+      "dino": 0.8673006296157837,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6314156949520111,
+      "teacher_feature_std": 0.1867816522717476,
+      "teacher_marginal_entropy": 2.9555389285087585,
+      "teacher_information_gap": 2.32412326335907
+    },
+    {
+      "dino": 0.8236285150051117,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.6128024905920029,
+      "teacher_feature_std": 0.18618210777640343,
+      "teacher_marginal_entropy": 2.9830076098442078,
+      "teacher_information_gap": 2.370205044746399
+    },
+    {
+      "dino": 0.7990863472223282,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.5835362374782562,
+      "teacher_feature_std": 0.18719721212983131,
+      "teacher_marginal_entropy": 3.004686951637268,
+      "teacher_information_gap": 2.4211507439613342
+    },
+    {
+      "dino": 0.7556042969226837,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.5535242334008217,
+      "teacher_feature_std": 0.1870054230093956,
+      "teacher_marginal_entropy": 2.9682754278182983,
+      "teacher_information_gap": 2.4147512316703796
+    },
+    {
+      "dino": 0.7387922704219818,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.5263863280415535,
+      "teacher_feature_std": 0.18665216118097305,
+      "teacher_marginal_entropy": 2.9269973635673523,
+      "teacher_information_gap": 2.4006110429763794
+    },
+    {
+      "dino": 0.7173477411270142,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.5059977024793625,
+      "teacher_feature_std": 0.18706538900732994,
+      "teacher_marginal_entropy": 2.9737990498542786,
+      "teacher_information_gap": 2.4678013920783997
+    },
+    {
+      "dino": 0.6788566708564758,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.48303063958883286,
+      "teacher_feature_std": 0.18738939240574837,
+      "teacher_marginal_entropy": 2.9663158655166626,
+      "teacher_information_gap": 2.4832852482795715
+    },
+    {
+      "dino": 0.6485926657915115,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.4625347852706909,
+      "teacher_feature_std": 0.18767334520816803,
+      "teacher_marginal_entropy": 2.9742814898490906,
+      "teacher_information_gap": 2.5117467641830444
+    },
+    {
+      "dino": 0.6034684926271439,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.4482339322566986,
+      "teacher_feature_std": 0.18751615285873413,
+      "teacher_marginal_entropy": 2.97684782743454,
+      "teacher_information_gap": 2.5286139249801636
+    },
+    {
+      "dino": 0.613129049539566,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.43100620061159134,
+      "teacher_feature_std": 0.18660224974155426,
+      "teacher_marginal_entropy": 2.9590097665786743,
+      "teacher_information_gap": 2.528003513813019
+    },
+    {
+      "dino": 0.581446185708046,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.40545161813497543,
+      "teacher_feature_std": 0.18761106953024864,
+      "teacher_marginal_entropy": 2.9774245023727417,
+      "teacher_information_gap": 2.571972966194153
+    },
+    {
+      "dino": 0.5660552233457565,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3934679329395294,
+      "teacher_feature_std": 0.187482338398695,
+      "teacher_marginal_entropy": 2.961165428161621,
+      "teacher_information_gap": 2.5676974654197693
+    },
+    {
+      "dino": 0.5484143793582916,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.37809640914201736,
+      "teacher_feature_std": 0.18811309337615967,
+      "teacher_marginal_entropy": 2.977831721305847,
+      "teacher_information_gap": 2.5997353196144104
+    },
+    {
+      "dino": 0.5493857190012932,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3643893375992775,
+      "teacher_feature_std": 0.18785164505243301,
+      "teacher_marginal_entropy": 2.9726120233535767,
+      "teacher_information_gap": 2.6082226634025574
+    },
+    {
+      "dino": 0.5042115598917007,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3533872589468956,
+      "teacher_feature_std": 0.18765750154852867,
+      "teacher_marginal_entropy": 2.9531704783439636,
+      "teacher_information_gap": 2.599783182144165
+    },
+    {
+      "dino": 0.5058854222297668,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3319686949253082,
+      "teacher_feature_std": 0.18799825757741928,
+      "teacher_marginal_entropy": 2.969100058078766,
+      "teacher_information_gap": 2.6371313333511353
+    },
+    {
+      "dino": 0.4748942255973816,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3276694118976593,
+      "teacher_feature_std": 0.1871253214776516,
+      "teacher_marginal_entropy": 2.9570392966270447,
+      "teacher_information_gap": 2.6293699145317078
+    },
+    {
+      "dino": 0.4610363766551018,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3157854676246643,
+      "teacher_feature_std": 0.18759307265281677,
+      "teacher_marginal_entropy": 2.927548348903656,
+      "teacher_information_gap": 2.6117628812789917
+    },
+    {
+      "dino": 0.4446287900209427,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.30851009488105774,
+      "teacher_feature_std": 0.18803737312555313,
+      "teacher_marginal_entropy": 2.9585352540016174,
+      "teacher_information_gap": 2.650025188922882
+    },
+    {
+      "dino": 0.43856384605169296,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.3020359054207802,
+      "teacher_feature_std": 0.18812478706240654,
+      "teacher_marginal_entropy": 2.9317293763160706,
+      "teacher_information_gap": 2.6296935081481934
+    },
+    {
+      "dino": 0.4283473417162895,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.29401517286896706,
+      "teacher_feature_std": 0.18822886422276497,
+      "teacher_marginal_entropy": 2.9619492292404175,
+      "teacher_information_gap": 2.6679340600967407
+    },
+    {
+      "dino": 0.43089988827705383,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.27795448899269104,
+      "teacher_feature_std": 0.1880980022251606,
+      "teacher_marginal_entropy": 2.9772419333457947,
+      "teacher_information_gap": 2.6992874145507812
+    },
+    {
+      "dino": 0.43883004784584045,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2792704589664936,
+      "teacher_feature_std": 0.18834098428487778,
+      "teacher_marginal_entropy": 2.9429951906204224,
+      "teacher_information_gap": 2.6637247800827026
+    },
+    {
+      "dino": 0.411825031042099,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.26940063387155533,
+      "teacher_feature_std": 0.18873928114771843,
+      "teacher_marginal_entropy": 2.976396083831787,
+      "teacher_information_gap": 2.70699542760849
+    },
+    {
+      "dino": 0.4144311398267746,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2701971270143986,
+      "teacher_feature_std": 0.18822814896702766,
+      "teacher_marginal_entropy": 2.899186909198761,
+      "teacher_information_gap": 2.6289897561073303
+    },
+    {
+      "dino": 0.39219559729099274,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2591501995921135,
+      "teacher_feature_std": 0.18858325108885765,
+      "teacher_marginal_entropy": 2.935914397239685,
+      "teacher_information_gap": 2.676764190196991
+    },
+    {
+      "dino": 0.39959967136383057,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.25308647751808167,
+      "teacher_feature_std": 0.1884239949285984,
+      "teacher_marginal_entropy": 2.936319410800934,
+      "teacher_information_gap": 2.6832329630851746
+    },
+    {
+      "dino": 0.3865140825510025,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.242172971367836,
+      "teacher_feature_std": 0.18717529997229576,
+      "teacher_marginal_entropy": 2.8790223002433777,
+      "teacher_information_gap": 2.636849343776703
+    },
+    {
+      "dino": 0.38235214352607727,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.24265837669372559,
+      "teacher_feature_std": 0.18919676169753075,
+      "teacher_marginal_entropy": 2.944880187511444,
+      "teacher_information_gap": 2.7022218108177185
+    },
+    {
+      "dino": 0.36977263540029526,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.24618389457464218,
+      "teacher_feature_std": 0.18843787536025047,
+      "teacher_marginal_entropy": 2.9553505778312683,
+      "teacher_information_gap": 2.709166646003723
+    },
+    {
+      "dino": 0.3622576594352722,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.24285580217838287,
+      "teacher_feature_std": 0.1885629966855049,
+      "teacher_marginal_entropy": 2.892173111438751,
+      "teacher_information_gap": 2.6493173241615295
+    },
+    {
+      "dino": 0.35462378710508347,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.23272640630602837,
+      "teacher_feature_std": 0.18887995183467865,
+      "teacher_marginal_entropy": 2.9636492133140564,
+      "teacher_information_gap": 2.730922818183899
+    },
+    {
+      "dino": 0.3679128363728523,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.23515814915299416,
+      "teacher_feature_std": 0.1885574609041214,
+      "teacher_marginal_entropy": 2.973782539367676,
+      "teacher_information_gap": 2.738624393939972
+    },
+    {
+      "dino": 0.3443109840154648,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.22733471170067787,
+      "teacher_feature_std": 0.1884726919233799,
+      "teacher_marginal_entropy": 2.938217341899872,
+      "teacher_information_gap": 2.710882604122162
+    },
+    {
+      "dino": 0.38463498651981354,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.22722721844911575,
+      "teacher_feature_std": 0.1886729560792446,
+      "teacher_marginal_entropy": 2.9558900594711304,
+      "teacher_information_gap": 2.72866290807724
+    },
+    {
+      "dino": 0.3410179913043976,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.22165530174970627,
+      "teacher_feature_std": 0.18875153735280037,
+      "teacher_marginal_entropy": 2.89179927110672,
+      "teacher_information_gap": 2.670143961906433
+    },
+    {
+      "dino": 0.3410900682210922,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2252209559082985,
+      "teacher_feature_std": 0.18860257789492607,
+      "teacher_marginal_entropy": 2.931094229221344,
+      "teacher_information_gap": 2.7058733701705933
+    },
+    {
+      "dino": 0.3305920884013176,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21847722679376602,
+      "teacher_feature_std": 0.1891198679804802,
+      "teacher_marginal_entropy": 2.942751944065094,
+      "teacher_information_gap": 2.724274754524231
+    },
+    {
+      "dino": 0.32697363942861557,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21870959550142288,
+      "teacher_feature_std": 0.1882457435131073,
+      "teacher_marginal_entropy": 2.9455462098121643,
+      "teacher_information_gap": 2.726836681365967
+    },
+    {
+      "dino": 0.3232209235429764,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.2106095440685749,
+      "teacher_feature_std": 0.1894202046096325,
+      "teacher_marginal_entropy": 2.963526964187622,
+      "teacher_information_gap": 2.7529174089431763
+    },
+    {
+      "dino": 0.3327602744102478,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21634240448474884,
+      "teacher_feature_std": 0.18856846913695335,
+      "teacher_marginal_entropy": 2.946342885494232,
+      "teacher_information_gap": 2.7300004959106445
+    },
+    {
+      "dino": 0.3240489885210991,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.20545094460248947,
+      "teacher_feature_std": 0.18863117694854736,
+      "teacher_marginal_entropy": 2.961330473423004,
+      "teacher_information_gap": 2.7558794617652893
+    },
+    {
+      "dino": 0.332980677485466,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.20683934539556503,
+      "teacher_feature_std": 0.18858656287193298,
+      "teacher_marginal_entropy": 2.9423903226852417,
+      "teacher_information_gap": 2.7355509996414185
+    },
+    {
+      "dino": 0.3265981897711754,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21315256878733635,
+      "teacher_feature_std": 0.18901622667908669,
+      "teacher_marginal_entropy": 2.9541443586349487,
+      "teacher_information_gap": 2.740991771221161
+    },
+    {
+      "dino": 0.32544442266225815,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21134648099541664,
+      "teacher_feature_std": 0.18915939703583717,
+      "teacher_marginal_entropy": 2.964385688304901,
+      "teacher_information_gap": 2.753039240837097
+    },
+    {
+      "dino": 0.34220076352357864,
+      "cross_modal": 0.0,
+      "teacher_entropy": 0.21448948979377747,
+      "teacher_feature_std": 0.18913952633738518,
+      "teacher_marginal_entropy": 2.9174329042434692,
+      "teacher_information_gap": 2.7029433846473694
+    }
+  ],
+  "joint_cross_dino": [
+    {
+      "dino": 1.452930897474289,
+      "cross_modal": 3.9071720242500305,
+      "teacher_entropy": 0.9523316919803619,
+      "teacher_feature_std": 0.17712360620498657,
+      "teacher_marginal_entropy": 2.2401325702667236,
+      "teacher_information_gap": 1.2878008782863617
+    },
+    {
+      "dino": 1.4675906300544739,
+      "cross_modal": 3.4496710300445557,
+      "teacher_entropy": 1.0773788690567017,
+      "teacher_feature_std": 0.1768980249762535,
+      "teacher_marginal_entropy": 2.4680368304252625,
+      "teacher_information_gap": 1.3906579613685608
+    },
+    {
+      "dino": 1.5522908866405487,
+      "cross_modal": 3.359885334968567,
+      "teacher_entropy": 1.1871143579483032,
+      "teacher_feature_std": 0.17778410017490387,
+      "teacher_marginal_entropy": 2.6689335703849792,
+      "teacher_information_gap": 1.481819212436676
+    },
+    {
+      "dino": 1.6168414652347565,
+      "cross_modal": 3.4220765829086304,
+      "teacher_entropy": 1.2517067193984985,
+      "teacher_feature_std": 0.17777592688798904,
+      "teacher_marginal_entropy": 2.8155840635299683,
+      "teacher_information_gap": 1.5638773441314697
+    },
+    {
+      "dino": 1.6360532939434052,
+      "cross_modal": 3.4032289385795593,
+      "teacher_entropy": 1.2741642892360687,
+      "teacher_feature_std": 0.1781373731791973,
+      "teacher_marginal_entropy": 2.8969497084617615,
+      "teacher_information_gap": 1.6227854192256927
+    },
+    {
+      "dino": 1.6028165817260742,
+      "cross_modal": 3.344413995742798,
+      "teacher_entropy": 1.268018662929535,
+      "teacher_feature_std": 0.17833781614899635,
+      "teacher_marginal_entropy": 2.947900712490082,
+      "teacher_information_gap": 1.6798820495605469
+    },
+    {
+      "dino": 1.5663905441761017,
+      "cross_modal": 3.2438724040985107,
+      "teacher_entropy": 1.241422027349472,
+      "teacher_feature_std": 0.17948763817548752,
+      "teacher_marginal_entropy": 2.961108446121216,
+      "teacher_information_gap": 1.7196864187717438
+    },
+    {
+      "dino": 1.503369152545929,
+      "cross_modal": 3.16081565618515,
+      "teacher_entropy": 1.1997647285461426,
+      "teacher_feature_std": 0.1804741695523262,
+      "teacher_marginal_entropy": 2.9326484203338623,
+      "teacher_information_gap": 1.7328836917877197
+    },
+    {
+      "dino": 1.442815899848938,
+      "cross_modal": 3.10089647769928,
+      "teacher_entropy": 1.137140303850174,
+      "teacher_feature_std": 0.18047760054469109,
+      "teacher_marginal_entropy": 2.9021430611610413,
+      "teacher_information_gap": 1.7650027573108673
+    },
+    {
+      "dino": 1.3838741779327393,
+      "cross_modal": 3.094034790992737,
+      "teacher_entropy": 1.0808755904436111,
+      "teacher_feature_std": 0.1809605322778225,
+      "teacher_marginal_entropy": 2.9158517718315125,
+      "teacher_information_gap": 1.8349761962890625
+    },
+    {
+      "dino": 1.2965900897979736,
+      "cross_modal": 3.0771222710609436,
+      "teacher_entropy": 1.028056487441063,
+      "teacher_feature_std": 0.18102356418967247,
+      "teacher_marginal_entropy": 2.900094985961914,
+      "teacher_information_gap": 1.8720385134220123
+    },
+    {
+      "dino": 1.2505725026130676,
+      "cross_modal": 3.108448803424835,
+      "teacher_entropy": 0.9854797720909119,
+      "teacher_feature_std": 0.18110737577080727,
+      "teacher_marginal_entropy": 2.8861814737319946,
+      "teacher_information_gap": 1.9007016718387604
+    },
+    {
+      "dino": 1.1856028139591217,
+      "cross_modal": 3.1242294311523438,
+      "teacher_entropy": 0.9377142637968063,
+      "teacher_feature_std": 0.18077310547232628,
+      "teacher_marginal_entropy": 2.891314387321472,
+      "teacher_information_gap": 1.9536001682281494
+    },
+    {
+      "dino": 1.1551647782325745,
+      "cross_modal": 3.150758147239685,
+      "teacher_entropy": 0.8992550522089005,
+      "teacher_feature_std": 0.18111109361052513,
+      "teacher_marginal_entropy": 2.8880829215049744,
+      "teacher_information_gap": 1.988827884197235
+    },
+    {
+      "dino": 1.1160321235656738,
+      "cross_modal": 3.1601272225379944,
+      "teacher_entropy": 0.8619287461042404,
+      "teacher_feature_std": 0.18165016546845436,
+      "teacher_marginal_entropy": 2.9193641543388367,
+      "teacher_information_gap": 2.057435393333435
+    },
+    {
+      "dino": 1.0552567541599274,
+      "cross_modal": 3.1688525676727295,
+      "teacher_entropy": 0.8348441421985626,
+      "teacher_feature_std": 0.18120555952191353,
+      "teacher_marginal_entropy": 2.907360792160034,
+      "teacher_information_gap": 2.072516620159149
+    },
+    {
+      "dino": 1.034107744693756,
+      "cross_modal": 3.1763265132904053,
+      "teacher_entropy": 0.8035528510808945,
+      "teacher_feature_std": 0.18145106360316277,
+      "teacher_marginal_entropy": 2.9083216190338135,
+      "teacher_information_gap": 2.104768753051758
+    },
+    {
+      "dino": 0.9943928718566895,
+      "cross_modal": 3.18977153301239,
+      "teacher_entropy": 0.7658099383115768,
+      "teacher_feature_std": 0.18120335787534714,
+      "teacher_marginal_entropy": 2.8973785638809204,
+      "teacher_information_gap": 2.1315686106681824
+    },
+    {
+      "dino": 0.9663591086864471,
+      "cross_modal": 3.1937363147735596,
+      "teacher_entropy": 0.7368904203176498,
+      "teacher_feature_std": 0.18127258121967316,
+      "teacher_marginal_entropy": 2.880487084388733,
+      "teacher_information_gap": 2.1435967087745667
+    },
+    {
+      "dino": 0.9147153198719025,
+      "cross_modal": 3.1950438022613525,
+      "teacher_entropy": 0.7183135002851486,
+      "teacher_feature_std": 0.18033775687217712,
+      "teacher_marginal_entropy": 2.8945101499557495,
+      "teacher_information_gap": 2.1761966943740845
+    },
+    {
+      "dino": 0.8942970186471939,
+      "cross_modal": 3.2035019993782043,
+      "teacher_entropy": 0.6812770515680313,
+      "teacher_feature_std": 0.181160818785429,
+      "teacher_marginal_entropy": 2.9111451506614685,
+      "teacher_information_gap": 2.2298680543899536
+    },
+    {
+      "dino": 0.8543566316366196,
+      "cross_modal": 3.203271806240082,
+      "teacher_entropy": 0.6447898149490356,
+      "teacher_feature_std": 0.1806032732129097,
+      "teacher_marginal_entropy": 2.8674086928367615,
+      "teacher_information_gap": 2.222618877887726
+    },
+    {
+      "dino": 0.8479622900485992,
+      "cross_modal": 3.203125476837158,
+      "teacher_entropy": 0.61723193526268,
+      "teacher_feature_std": 0.18002686277031898,
+      "teacher_marginal_entropy": 2.851902186870575,
+      "teacher_information_gap": 2.2346702814102173
+    },
+    {
+      "dino": 0.8010874539613724,
+      "cross_modal": 3.195256531238556,
+      "teacher_entropy": 0.5813933312892914,
+      "teacher_feature_std": 0.18061066046357155,
+      "teacher_marginal_entropy": 2.8766709566116333,
+      "teacher_information_gap": 2.2952776551246643
+    },
+    {
+      "dino": 0.7482958883047104,
+      "cross_modal": 3.18926864862442,
+      "teacher_entropy": 0.5652005448937416,
+      "teacher_feature_std": 0.18056746199727058,
+      "teacher_marginal_entropy": 2.8658483624458313,
+      "teacher_information_gap": 2.3006478548049927
+    },
+    {
+      "dino": 0.7122734636068344,
+      "cross_modal": 3.188011348247528,
+      "teacher_entropy": 0.5316038429737091,
+      "teacher_feature_std": 0.18053945899009705,
+      "teacher_marginal_entropy": 2.876083016395569,
+      "teacher_information_gap": 2.3444791436195374
+    },
+    {
+      "dino": 0.6762038171291351,
+      "cross_modal": 3.1813599467277527,
+      "teacher_entropy": 0.5135026425123215,
+      "teacher_feature_std": 0.18027342483401299,
+      "teacher_marginal_entropy": 2.884669840335846,
+      "teacher_information_gap": 2.371167242527008
+    },
+    {
+      "dino": 0.6804593056440353,
+      "cross_modal": 3.175816297531128,
+      "teacher_entropy": 0.4953253045678139,
+      "teacher_feature_std": 0.17920475080609322,
+      "teacher_marginal_entropy": 2.844707727432251,
+      "teacher_information_gap": 2.3493823409080505
+    },
+    {
+      "dino": 0.6541211158037186,
+      "cross_modal": 3.1715312600135803,
+      "teacher_entropy": 0.47043225914239883,
+      "teacher_feature_std": 0.18011104688048363,
+      "teacher_marginal_entropy": 2.85851788520813,
+      "teacher_information_gap": 2.3880856037139893
+    },
+    {
+      "dino": 0.6529914140701294,
+      "cross_modal": 3.1736063957214355,
+      "teacher_entropy": 0.4532977044582367,
+      "teacher_feature_std": 0.17971160635352135,
+      "teacher_marginal_entropy": 2.856869399547577,
+      "teacher_information_gap": 2.4035717248916626
+    },
+    {
+      "dino": 0.6002486348152161,
+      "cross_modal": 3.165969669818878,
+      "teacher_entropy": 0.4400283843278885,
+      "teacher_feature_std": 0.18046410009264946,
+      "teacher_marginal_entropy": 2.850969672203064,
+      "teacher_information_gap": 2.4109413027763367
+    },
+    {
+      "dino": 0.6163547188043594,
+      "cross_modal": 3.1677701473236084,
+      "teacher_entropy": 0.42384519428014755,
+      "teacher_feature_std": 0.1801566295325756,
+      "teacher_marginal_entropy": 2.864584803581238,
+      "teacher_information_gap": 2.4407395720481873
+    },
+    {
+      "dino": 0.5820434093475342,
+      "cross_modal": 3.155128240585327,
+      "teacher_entropy": 0.40937069058418274,
+      "teacher_feature_std": 0.17984572798013687,
+      "teacher_marginal_entropy": 2.81245219707489,
+      "teacher_information_gap": 2.4030814170837402
+    },
+    {
+      "dino": 0.5753466039896011,
+      "cross_modal": 3.1571486592292786,
+      "teacher_entropy": 0.39715658128261566,
+      "teacher_feature_std": 0.17993223294615746,
+      "teacher_marginal_entropy": 2.8392727375030518,
+      "teacher_information_gap": 2.4421162009239197
+    },
+    {
+      "dino": 0.5481510609388351,
+      "cross_modal": 3.146253228187561,
+      "teacher_entropy": 0.3912747651338577,
+      "teacher_feature_std": 0.17905228212475777,
+      "teacher_marginal_entropy": 2.8193511962890625,
+      "teacher_information_gap": 2.428076386451721
+    },
+    {
+      "dino": 0.5263724401593208,
+      "cross_modal": 3.1404170393943787,
+      "teacher_entropy": 0.37269870191812515,
+      "teacher_feature_std": 0.1789795458316803,
+      "teacher_marginal_entropy": 2.8193142414093018,
+      "teacher_information_gap": 2.446615517139435
+    },
+    {
+      "dino": 0.4980226308107376,
+      "cross_modal": 3.1321337819099426,
+      "teacher_entropy": 0.36079487949609756,
+      "teacher_feature_std": 0.17958653718233109,
+      "teacher_marginal_entropy": 2.8363954424858093,
+      "teacher_information_gap": 2.475600481033325
+    },
+    {
+      "dino": 0.4990164488554001,
+      "cross_modal": 3.1338656544685364,
+      "teacher_entropy": 0.3457438498735428,
+      "teacher_feature_std": 0.17946888878941536,
+      "teacher_marginal_entropy": 2.798399865627289,
+      "teacher_information_gap": 2.4526560306549072
+    },
+    {
+      "dino": 0.48854881525039673,
+      "cross_modal": 3.1246917247772217,
+      "teacher_entropy": 0.3449680283665657,
+      "teacher_feature_std": 0.17950162664055824,
+      "teacher_marginal_entropy": 2.818705976009369,
+      "teacher_information_gap": 2.473737895488739
+    },
+    {
+      "dino": 0.4999062493443489,
+      "cross_modal": 3.1318554282188416,
+      "teacher_entropy": 0.3383610174059868,
+      "teacher_feature_std": 0.17943166941404343,
+      "teacher_marginal_entropy": 2.84562224149704,
+      "teacher_information_gap": 2.5072612166404724
+    },
+    {
+      "dino": 0.4968258962035179,
+      "cross_modal": 3.1268720030784607,
+      "teacher_entropy": 0.3266732320189476,
+      "teacher_feature_std": 0.17993779480457306,
+      "teacher_marginal_entropy": 2.8017149567604065,
+      "teacher_information_gap": 2.4750417470932007
+    },
+    {
+      "dino": 0.46422382444143295,
+      "cross_modal": 3.119211494922638,
+      "teacher_entropy": 0.32209571450948715,
+      "teacher_feature_std": 0.18026629090309143,
+      "teacher_marginal_entropy": 2.8284701108932495,
+      "teacher_information_gap": 2.506374418735504
+    },
+    {
+      "dino": 0.4741372913122177,
+      "cross_modal": 3.1151686310768127,
+      "teacher_entropy": 0.3159339502453804,
+      "teacher_feature_std": 0.1799127459526062,
+      "teacher_marginal_entropy": 2.7945679426193237,
+      "teacher_information_gap": 2.478633999824524
+    },
+    {
+      "dino": 0.449408158659935,
+      "cross_modal": 3.117706537246704,
+      "teacher_entropy": 0.3105757385492325,
+      "teacher_feature_std": 0.18002014979720116,
+      "teacher_marginal_entropy": 2.8162033557891846,
+      "teacher_information_gap": 2.5056275725364685
+    },
+    {
+      "dino": 0.46309515833854675,
+      "cross_modal": 3.105421245098114,
+      "teacher_entropy": 0.3025154359638691,
+      "teacher_feature_std": 0.1800004132091999,
+      "teacher_marginal_entropy": 2.825579881668091,
+      "teacher_information_gap": 2.5230644941329956
+    },
+    {
+      "dino": 0.4426264762878418,
+      "cross_modal": 3.105282485485077,
+      "teacher_entropy": 0.2952437996864319,
+      "teacher_feature_std": 0.17848586291074753,
+      "teacher_marginal_entropy": 2.7708661556243896,
+      "teacher_information_gap": 2.4756224155426025
+    },
+    {
+      "dino": 0.44648946076631546,
+      "cross_modal": 3.1003695130348206,
+      "teacher_entropy": 0.29928210377693176,
+      "teacher_feature_std": 0.1806437037885189,
+      "teacher_marginal_entropy": 2.796484887599945,
+      "teacher_information_gap": 2.497202754020691
+    },
+    {
+      "dino": 0.4210924282670021,
+      "cross_modal": 3.096058487892151,
+      "teacher_entropy": 0.2891921177506447,
+      "teacher_feature_std": 0.18001697212457657,
+      "teacher_marginal_entropy": 2.800084948539734,
+      "teacher_information_gap": 2.5108928084373474
+    },
+    {
+      "dino": 0.43263401091098785,
+      "cross_modal": 3.1111837029457092,
+      "teacher_entropy": 0.2893559969961643,
+      "teacher_feature_std": 0.17986120283603668,
+      "teacher_marginal_entropy": 2.7842347025871277,
+      "teacher_information_gap": 2.494878649711609
+    },
+    {
+      "dino": 0.4048900380730629,
+      "cross_modal": 3.099501132965088,
+      "teacher_entropy": 0.28320710733532906,
+      "teacher_feature_std": 0.18031543865799904,
+      "teacher_marginal_entropy": 2.821809232234955,
+      "teacher_information_gap": 2.538602113723755
+    },
+    {
+      "dino": 0.4264257401227951,
+      "cross_modal": 3.1018596291542053,
+      "teacher_entropy": 0.2828289642930031,
+      "teacher_feature_std": 0.18008079379796982,
+      "teacher_marginal_entropy": 2.83257919549942,
+      "teacher_information_gap": 2.54975026845932
+    },
+    {
+      "dino": 0.40383120626211166,
+      "cross_modal": 3.0842137932777405,
+      "teacher_entropy": 0.27643727883696556,
+      "teacher_feature_std": 0.17992397770285606,
+      "teacher_marginal_entropy": 2.810447931289673,
+      "teacher_information_gap": 2.534010589122772
+    },
+    {
+      "dino": 0.44236963987350464,
+      "cross_modal": 3.094797909259796,
+      "teacher_entropy": 0.2795240692794323,
+      "teacher_feature_std": 0.18030330911278725,
+      "teacher_marginal_entropy": 2.823008418083191,
+      "teacher_information_gap": 2.543484389781952
+    },
+    {
+      "dino": 0.3954053148627281,
+      "cross_modal": 3.0902085304260254,
+      "teacher_entropy": 0.27695179730653763,
+      "teacher_feature_std": 0.18019024282693863,
+      "teacher_marginal_entropy": 2.810907542705536,
+      "teacher_information_gap": 2.533955752849579
+    },
+    {
+      "dino": 0.4127733185887337,
+      "cross_modal": 3.094298839569092,
+      "teacher_entropy": 0.2720915786921978,
+      "teacher_feature_std": 0.18004321306943893,
+      "teacher_marginal_entropy": 2.8239564895629883,
+      "teacher_information_gap": 2.5518649220466614
+    },
+    {
+      "dino": 0.3904034495353699,
+      "cross_modal": 3.0740334391593933,
+      "teacher_entropy": 0.26918208226561546,
+      "teacher_feature_std": 0.18049665912985802,
+      "teacher_marginal_entropy": 2.809455990791321,
+      "teacher_information_gap": 2.540273904800415
+    },
+    {
+      "dino": 0.3907753750681877,
+      "cross_modal": 3.0898189544677734,
+      "teacher_entropy": 0.2645275928080082,
+      "teacher_feature_std": 0.17969388887286186,
+      "teacher_marginal_entropy": 2.7866284251213074,
+      "teacher_information_gap": 2.522100865840912
+    },
+    {
+      "dino": 0.378381110727787,
+      "cross_modal": 3.088745653629303,
+      "teacher_entropy": 0.2580484226346016,
+      "teacher_feature_std": 0.18075013905763626,
+      "teacher_marginal_entropy": 2.850572645664215,
+      "teacher_information_gap": 2.592524290084839
+    },
+    {
+      "dino": 0.3904627412557602,
+      "cross_modal": 3.0876243114471436,
+      "teacher_entropy": 0.25955989956855774,
+      "teacher_feature_std": 0.17985335737466812,
+      "teacher_marginal_entropy": 2.7923625111579895,
+      "teacher_information_gap": 2.5328025817871094
+    },
+    {
+      "dino": 0.3900497108697891,
+      "cross_modal": 3.079002559185028,
+      "teacher_entropy": 0.2595461383461952,
+      "teacher_feature_std": 0.17992645502090454,
+      "teacher_marginal_entropy": 2.8347766399383545,
+      "teacher_information_gap": 2.5752304792404175
+    },
+    {
+      "dino": 0.3993872106075287,
+      "cross_modal": 3.0805524587631226,
+      "teacher_entropy": 0.26183854788541794,
+      "teacher_feature_std": 0.1798999272286892,
+      "teacher_marginal_entropy": 2.8206077218055725,
+      "teacher_information_gap": 2.558769166469574
+    },
+    {
+      "dino": 0.3927074745297432,
+      "cross_modal": 3.0878824591636658,
+      "teacher_entropy": 0.25747403129935265,
+      "teacher_feature_std": 0.1802014224231243,
+      "teacher_marginal_entropy": 2.796298861503601,
+      "teacher_information_gap": 2.5388248562812805
+    },
+    {
+      "dino": 0.3739522248506546,
+      "cross_modal": 3.0617948174476624,
+      "teacher_entropy": 0.2599072493612766,
+      "teacher_feature_std": 0.18035826086997986,
+      "teacher_marginal_entropy": 2.8015284538269043,
+      "teacher_information_gap": 2.541621208190918
+    },
+    {
+      "dino": 0.4023207351565361,
+      "cross_modal": 3.0747013092041016,
+      "teacher_entropy": 0.25446316599845886,
+      "teacher_feature_std": 0.1805143766105175,
+      "teacher_marginal_entropy": 2.821747064590454,
+      "teacher_information_gap": 2.5672839283943176
+    }
+  ]
+}

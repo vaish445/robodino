@@ -1,0 +1,15 @@
+{
+  "status": "exploratory",
+  "prior_test_exposure": true,
+  "models": [
+    "eeg_scratch",
+    "eeg_dino",
+    "ecg_scratch",
+    "ecg_dino",
+    "joint_scratch",
+    "joint_dino",
+    "joint_cross_dino",
+    "majority"
+  ],
+  "n_trials": 414
+}
