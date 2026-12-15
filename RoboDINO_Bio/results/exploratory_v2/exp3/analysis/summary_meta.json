@@ -1,0 +1,16 @@
+{
+  "status": "exploratory",
+  "prior_test_exposure": true,
+  "models": [
+    "joint_scratch",
+    "joint_cross_exp2_base",
+    "joint_ssl_sched64",
+    "joint_ssl_proto32",
+    "joint_ssl_aug",
+    "joint_dino_ssl_full",
+    "eeg_dino_ssl_full",
+    "eeg_svm",
+    "joint_rf"
+  ],
+  "n_trials": 414
+}

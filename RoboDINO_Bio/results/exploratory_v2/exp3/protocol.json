@@ -1,0 +1,147 @@
+{
+  "status": "exploratory",
+  "prior_test_exposure": true,
+  "experiment": "exp3_ssl_schedule_prototypes_augmentations",
+  "arms": {
+    "joint_scratch": {
+      "ssl": false,
+      "stream": "joint"
+    },
+    "joint_cross_exp2_base": {
+      "ssl": true,
+      "stream": "joint",
+      "epochs": 16,
+      "cosine_lr": false,
+      "teacher_temp": [
+        0.04,
+        0.04
+      ],
+      "ema": [
+        0.94,
+        0.995
+      ],
+      "prototypes": 128,
+      "bottleneck": 128,
+      "aug_mode": "weak_v1",
+      "local_views": 1,
+      "local_patches": 5,
+      "cross_mode": "eeg_to_ecg",
+      "cross_weight": 0.5
+    },
+    "joint_ssl_sched64": {
+      "ssl": true,
+      "stream": "joint",
+      "epochs": 64,
+      "cosine_lr": true,
+      "teacher_temp": [
+        0.04,
+        0.06
+      ],
+      "ema": [
+        0.96,
+        0.996
+      ],
+      "prototypes": 128,
+      "bottleneck": 128,
+      "aug_mode": "weak_v1",
+      "local_views": 1,
+      "local_patches": 5,
+      "cross_mode": "eeg_to_ecg",
+      "cross_weight": 0.5
+    },
+    "joint_ssl_proto32": {
+      "ssl": true,
+      "stream": "joint",
+      "epochs": 64,
+      "cosine_lr": true,
+      "teacher_temp": [
+        0.04,
+        0.06
+      ],
+      "ema": [
+        0.96,
+        0.996
+      ],
+      "prototypes": 32,
+      "bottleneck": 32,
+      "aug_mode": "weak_v1",
+      "local_views": 1,
+      "local_patches": 5,
+      "cross_mode": "eeg_to_ecg",
+      "cross_weight": 0.5
+    },
+    "joint_ssl_aug": {
+      "ssl": true,
+      "stream": "joint",
+      "epochs": 64,
+      "cosine_lr": true,
+      "teacher_temp": [
+        0.04,
+        0.06
+      ],
+      "ema": [
+        0.96,
+        0.996
+      ],
+      "prototypes": 32,
+      "bottleneck": 32,
+      "aug_mode": "spectral",
+      "local_views": 2,
+      "local_patches": 4,
+      "cross_mode": "eeg_to_ecg",
+      "cross_weight": 0.5
+    },
+    "joint_dino_ssl_full": {
+      "ssl": true,
+      "stream": "joint",
+      "epochs": 64,
+      "cosine_lr": true,
+      "teacher_temp": [
+        0.04,
+        0.06
+      ],
+      "ema": [
+        0.96,
+        0.996
+      ],
+      "prototypes": 32,
+      "bottleneck": 32,
+      "aug_mode": "spectral",
+      "local_views": 2,
+      "local_patches": 4,
+      "cross_mode": "none",
+      "cross_weight": 0.0
+    },
+    "eeg_dino_ssl_full": {
+      "ssl": true,
+      "stream": "eeg",
+      "epochs": 64,
+      "cosine_lr": true,
+      "teacher_temp": [
+        0.04,
+        0.06
+      ],
+      "ema": [
+        0.96,
+        0.996
+      ],
+      "prototypes": 32,
+      "bottleneck": 32,
+      "aug_mode": "spectral",
+      "local_views": 2,
+      "local_patches": 4,
+      "cross_mode": "none",
+      "cross_weight": 0.0
+    }
+  },
+  "tuning_budget_per_model": 6,
+  "tuning_scope": "per_fold_validation_participants_only",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2"
+  }
+}

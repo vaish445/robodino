@@ -1,0 +1,50 @@
+{
+  "status": "exploratory",
+  "prior_test_exposure": true,
+  "experiment": "exp2_separate_centering_from_cross_modal_loss",
+  "arms": {
+    "joint_scratch": {
+      "ssl": false
+    },
+    "joint_dino": {
+      "ssl": true,
+      "center_mode": "own",
+      "cross_mode": "none",
+      "cross_weight": 0.0
+    },
+    "joint_dino_pooled_center": {
+      "ssl": true,
+      "center_mode": "pooled",
+      "cross_mode": "none",
+      "cross_weight": 0.0
+    },
+    "joint_cross_pooled_center": {
+      "ssl": true,
+      "center_mode": "pooled",
+      "cross_mode": "sym",
+      "cross_weight": 1.0
+    },
+    "joint_cross_branch_center": {
+      "ssl": true,
+      "center_mode": "per_branch",
+      "cross_mode": "sym",
+      "cross_weight": 1.0
+    },
+    "joint_cross_eeg_to_ecg": {
+      "ssl": true,
+      "center_mode": "per_branch",
+      "cross_mode": "eeg_to_ecg",
+      "cross_weight": 0.5
+    }
+  },
+  "tuning_budget_per_model": 6,
+  "tuning_scope": "per_fold_validation_participants_only",
+  "versions": {
+    "python": "3.13.7",
+    "numpy": "2.5.5",
+    "torch": "2.15.0",
+    "scipy": "1.18.1",
+    "sklearn": "1.10.0",
+    "pandas": "3.1.2"
+  }
+}

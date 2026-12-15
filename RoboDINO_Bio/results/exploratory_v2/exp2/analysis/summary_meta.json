@@ -1,0 +1,15 @@
+{
+  "status": "exploratory",
+  "prior_test_exposure": true,
+  "models": [
+    "joint_scratch",
+    "joint_dino",
+    "joint_dino_pooled_center",
+    "joint_cross_pooled_center",
+    "joint_cross_branch_center",
+    "joint_cross_eeg_to_ecg",
+    "eeg_svm",
+    "joint_rf"
+  ],
+  "n_trials": 414
+}

@@ -1,4 +1,4 @@
-﻿.venv/
+.venv/
 .cache/
 __pycache__/
 tmpnrk9axez/
@@ -9,3 +9,6 @@ tmpnrk9axez/
 *.safetensors
 *.bin
 *.npy
+*.joblib
+RoboDINO_Bio/results/exploratory_v2/data/
+RoboDINO_Bio/results/exploratory_v2/**/*.npz
